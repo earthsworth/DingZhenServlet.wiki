@@ -8,3 +8,5 @@
 - [ ] Search public profiles 
 - [ ] View public profiles
 - [ ] reserve
+
+We're working on the [online-config](https://github.com/CubeWhyMC/DingZhenServlet/tree/online-config) branch. We'll marge into master when everything done.
