@@ -1,1 +1,10 @@
-WIP
+- [x] Stage 17
+- [x] Stage 21 (Fake data)
+- [x] Load/Save online profile
+- [x] Load/Save private profile
+- [x] Load/Save private cheat profiles
+- [ ] Friends
+- [ ] Create Public profiles
+- [ ] Search public profiles 
+- [ ] View public profiles
+- [ ] reserve
