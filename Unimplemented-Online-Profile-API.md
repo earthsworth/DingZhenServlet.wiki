@@ -5,6 +5,6 @@
 - [ ] GET `/profile/public/review/view/<id>/<unknown>`
 - [ ] POST `/profile/public/create`
 - [ ] POST `/profile/private/reserve/`
-- [ ] POST `profile/public/list`
+- [x] POST `profile/public/list`
 
 Thanks [@muskf](https://github.com/muskf)
