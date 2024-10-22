@@ -4,7 +4,7 @@
 - [ ] DELETE `/profile/public/review/delete/<id>`
 - [ ] GET `/profile/public/review/view/<id>/<unknown>`
 - [ ] POST `/profile/public/create`
-- [ ] POST `/profile/private/reserve/`
+- [x] POST `/profile/private/reserve/`
 - [x] POST `profile/public/list`
 
 Thanks [@muskf](https://github.com/muskf)
