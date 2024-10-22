@@ -5,7 +5,7 @@
 - [x] Load/Save private cheat profiles
 - [ ] Friends
 - [ ] Create Public profiles
-- [ ] Search public profiles 
+- [x] Search public profiles 
 - [ ] View public profiles
 - [x] reserve
 
